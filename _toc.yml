@@ -1,0 +1,14 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+chapters:
+- file: 'Chapters/Pressure Relief Valves - How They Prevent Plant Accidents.md'
+  title: 'Pressure Relief Valves - How They Prevent Plant Accidents (coming soon)'
+- file: 'Chapters/Understanding Level Control in Storage Tanks.md'
+  title: 'Understanding Level Control in Storage Tanks (coming soon)'
+- file: 'Chapters/The Basics of Pump Curves and System Curves.md'
+  title: 'The Basics of Pump Curves and System Curves (coming soon)'
+- file: 'Chapters/Cooling Towers - Everyday Heat Rejection in Industry.md'
+  title: 'Cooling Towers - Everyday Heat Rejection in Industry (coming soon)'
